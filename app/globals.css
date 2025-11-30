@@ -1,26 +1,44 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
+@theme {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  /* Custom Colors - Cinematic Noir */
+  --color-bg-black: #0B0B0C;
+  /* Rich Black */
+  --color-text-off-white: #ECECEC;
+  /* Smoke White */
+  --color-text-muted: #888888;
+  --color-brand: #FF5500;
+  /* Burnt Orange (Default) */
+
+  /* Custom Fonts */
+  --font-sans: var(--font-syne);
+  --font-mono: var(--font-space-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --background: #0B0B0C;
+  --foreground: #ECECEC;
+  --brand-color: #FF5500;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), sans-serif;
+  cursor: none;
+  /* Hide default cursor for custom cursor implementation */
+}
+
+/* Utilities for hiding scrollbar but keeping functionality if needed, 
+   though for this site we might want custom scroll behavior later */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
