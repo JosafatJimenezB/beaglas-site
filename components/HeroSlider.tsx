@@ -50,7 +50,7 @@ export default function HeroSlider() {
         <div className="absolute inset-0 flex items-center justify-center">
              <div className="absolute inset-0 z-0">
                 <img 
-                  src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=2000&auto=format&fit=crop" 
+                  src="/assets/produccion.jpeg" 
                   alt="Behind the scenes" 
                   className="w-full h-full object-cover opacity-60"
                 />
@@ -68,14 +68,18 @@ export default function HeroSlider() {
          <div className="absolute top-0 left-0 w-screen h-full flex items-center justify-center bg-black">
              <div className="absolute inset-0 z-0">
                 <img 
-                  src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=2000&auto=format&fit=crop" 
+                  src="/assets/produccion.jpeg" 
                   alt="Cinematic Result" 
                   className="w-full h-full object-cover"
                 />
              </div>
-             <div className="text-center p-10 max-w-lg z-20 relative mix-blend-difference">
-                <h1 className="text-6xl md:text-8xl font-bold mb-4 text-white font-sans tracking-tighter">BEAGLAS</h1>
-                <p className="text-2xl text-gray-200 font-mono">Resultados de cine. Calidad humana.</p>
+             <div className="text-center p-10 max-w-lg z-20 relative">
+                <img
+                  src="/assets/beaglas-logo.png"
+                  alt="Logo"
+                  className="w-64 h-auto mb-4 mx-auto"
+                />
+                <p className="text-2xl text-gray-200 font-mono mix-blend-difference">Resultados de cine. Calidad humana.</p>
              </div>
          </div>
       </div>

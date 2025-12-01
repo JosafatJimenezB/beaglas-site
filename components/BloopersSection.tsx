@@ -9,37 +9,37 @@ gsap.registerPlugin(ScrollTrigger);
 const BLOOPERS = [
   { 
     type: "video", 
-    src: "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4", 
+    src: "/assets/reyes.mp4", 
     aspect: "aspect-video",
     label: "Lighting Test (Fail)"
   },
   { 
     type: "video", 
-    src: "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4", 
+    src: "/assets/byd.mp4", 
     aspect: "aspect-[9/16]",
     label: "Action Scene (Cut)"
   },
   { 
     type: "video", 
-    src: "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4", 
+    src: "/assets/mazda.mp4", 
     aspect: "aspect-square",
     label: "B-Roll Chaos"
   },
   { 
     type: "video", 
-    src: "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4", 
+    src: "/assets/byd2.mp4", 
     aspect: "aspect-[4/3]",
     label: "Drone Crash (Casi)"
   },
   { 
     type: "video", 
-    src: "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4", 
+    src: "/assets/hackrush.mp4", 
     aspect: "aspect-[9/16]",
     label: "Actor Meltdown"
   },
   { 
     type: "video", 
-    src: "https://storage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4", 
+    src: "/assets/mazda.mp4", 
     aspect: "aspect-square",
     label: "Car Rig Fail"
   },

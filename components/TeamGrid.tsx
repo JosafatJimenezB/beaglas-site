@@ -5,38 +5,38 @@ import gsap from "gsap";
 
 const TEAM_MEMBERS = [
   {
-    name: "Alex Rivera",
-    role: "Director & Visionary",
-    superpower: "Seeing the future (and deadlines)",
-    snack: "Spicy Peanuts",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop",
+    name: "Daniel Altamirano",
+    role: "Director & Visionario",
+    superpower: "Ver el futuro (y los plazos)",
+    snack: "Chicles de menta",
+    image: "/assets/daniel.JPG",
     funImage: "https://images.unsplash.com/photo-1543852786-1cf6624b9987?q=80&w=800&auto=format&fit=crop", // Cat meme placeholder
     audio: "/audio/alex-intro.mp3", // Placeholder
   },
   {
-    name: "Sarah Chen",
-    role: "Lead Editor",
-    superpower: "Frame-perfect cuts",
-    snack: "Dark Chocolate",
-    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=800&auto=format&fit=crop",
+    name: "Nadia Sandoval",
+    role: "Coordinadora / administrativa",
+    superpower: "Organizar todo",
+    snack: "Chicles de menta",
+    image: "/assets/nadia.JPG",
     funImage: "https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=800&auto=format&fit=crop", // Dog placeholder
     audio: "/audio/sarah-intro.mp3", // Placeholder
   },
   {
-    name: "Mike Ross",
-    role: "Sound Engineer",
-    superpower: "Hearing electricity",
-    snack: "Coffee (IV Drip)",
-    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800&auto=format&fit=crop",
+    name: "Tilin",
+    role: "CEO Beaglas",
+    superpower: "Ser el jefazo",
+    snack: "Pedigree",
+    image: "/assets/ceo.webp",
     funImage: "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?q=80&w=800&auto=format&fit=crop", // Dog placeholder
     audio: "/audio/mike-intro.mp3", // Placeholder
   },
   {
-    name: "Elena Gomez",
-    role: "Colorist",
-    superpower: "Inventing new colors",
-    snack: "Gummy Bears",
-    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=800&auto=format&fit=crop",
+    name: "Milka",
+    role: "Vicepresidenta",
+    superpower: "Ser la jefa",
+    snack: "Pedigree",
+    image: "/assets/tilin.webp",
     funImage: "https://images.unsplash.com/photo-1518717758536-85ae29035b6d?q=80&w=800&auto=format&fit=crop", // Dog placeholder
     audio: "/audio/elena-intro.mp3", // Placeholder
   },
